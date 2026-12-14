@@ -1,0 +1,14 @@
+<div class="statusBar">
+    <button mat-raised-button class="sb_button" (click)="emitShowHint()">?</button>
+    <button mat-raised-button class="sb_button" (click)="emitClearGuessRow()"
+        [disabled]="!statusBarData.isGuessRowFull"><span class="material-icons">skip_next</span>
+    </button>
+    <div class="score">
+        <b>
+            {{statusBarData.score}} : {{statusBarData.rowScore}}
+        </b>
+    </div>
+    <input type="image" [src]="statusBarData.screenModeIcon" class="screenModeButton" (click)="toggleScreenMode()" />
+    <button mat-raised-button class="sb_button" (click)="emitShowCredits()"><span
+            class="material-icons">settings</span></button>
+</div>

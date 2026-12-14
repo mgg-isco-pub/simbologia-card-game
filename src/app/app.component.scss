@@ -1,0 +1,35 @@
+.gameBoard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.flexRow {
+    display: flex;
+    flex-direction: row;
+}
+
+.guessRow {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.statusBarRoot {
+    width: 100%;
+}
+
+.shadow {
+    box-shadow: 6px 6px 3px darkgray
+}
+
+.celebration {
+    position: absolute;
+    z-index: 99;
+    left: 5px;
+    top: 5px;
+}
+
+.hidden {
+    display: none;
+}

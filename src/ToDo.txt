@@ -1,0 +1,97 @@
+X set the size of the card based on screen size
+X prepare a few more testing card images
+X randomize card symbols
+
+X drag/drop does now works on
+  X on mobile
+  X on chrome 
+  X on safari 
+
+X hide "divider" when screen is not big enough
+X rounded card back (12 px radius)
+
+X test different card layout depending on device orientation
+
+X Cardsize based on screen size 
+
+X Fullscreen mode specially for mobile 
+  https://stackoverflow.com/questions/51998594/how-to-make-google-chrome-go-full-screen-in-angular-4-application
+
+X Use icons instead of text to switch screen mode
+
+X validate guess cards before recieving them
+
+X Show credits
+
+X Add a status bar
+  X scoring
+  X screen mode
+
+X Improve status card layout 
+
+X When screen mode toggle calculate cardsize again
+
+X when window size/rotation changes adapt correcty
+
+X allow click-origin click-destination to move cards :
+  X single card selection
+  X detect destination space 
+
+X Keep game contect regardless of device rotation/window resize
+
+X Visual feedback whWhen card is incorrect
+    X reveal card to help user keep track of tried ones 
+
+X Button to restart game
+
+X Clear top row when is complete 
+
+X remove this static fields in GameContext
+    X static assetsPath = '/assets/';
+    X static cardSize: number;
+
+X HINT button
+
+X show HINT 
+  X prepare card info for hints
+  X when no card selected highlight for a moment all : "RostrosLunas, Deidades, Animales o Simbolos"
+
+X Move up score in a compact way
+
+X BUG: sometimes the hint keeps blinking 
+
+X Button for "limpiar fila"
+
+X Show credits on "floating popup"
+    Concepto e ilustrador: Luz Myriam Gutiérrez Gracia
+    Desarrollador: Mauricio Gracia Gutiérrez
+    Asset: Helena Díaz Izquierdo
+
+X BUG: when ROTATING screen empty cardspaces get filled again 
+
+X Improve HINT effect with transparent curtain in front
+
+X Keep cardspace placeholder ON TOP of the added card
+
+X Confirmation for restart/card switch when game has already started
+
+X Fix clear-row logic 
+
+X When FIVE ROWS have been filled, CELEBRATE IT !
+  X confetti effect
+  X message
+  X show credits/reset game
+
+- Layout or button size has somw wrong calculation when it first loads (mobile)
+
+- Detect when using ESC to exit screen mode
+
+
+
+
+
+
+
+
+
+

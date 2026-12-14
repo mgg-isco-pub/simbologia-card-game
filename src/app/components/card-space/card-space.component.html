@@ -1,0 +1,18 @@
+<div class="cardSpace" [ngClass]="{
+        emptySpace:cardSpace.isEmpty, 
+        movable:isBeingMoved, 
+        selected:cardSpace.card?.isSelected}" [attr.id]="cardSpace.id" (click)="clickOnSpace()"
+    [draggable]="cardSpace.hasCard" (dragstart)="drag()" (dragover)="allowDrop($event)" (drop)="drop($event)"
+    (pan)="onPan($event)" [style.left.px]="left" [style.top.px]="top" [style.width.px]="gameContext.cardSize"
+    [style.height.px]="gameContext.cardSize">
+    <ng-container *ngIf="cardSpace.hasCard">
+        <img [style.width.px]="gameContext.cardSize" [style.height.px]="gameContext.cardSize" [src]="getImagePath()">
+    </ng-container>
+    <div class="effect" [ngClass]="{
+            showingError: cardSpace.animationType == animationType.ERROR_EFFECT,
+            stoppingEffect: cardSpace.animationType == animationType.STOPPING_EFFECT,
+            showingHint: cardSpace.animationType == animationType.HINT_EFFECT}" [style.width.px]="gameContext.cardSize"
+        [style.height.px]="gameContext.cardSize" [style.top.px]="cardSpace.hasCard ? -gameContext.cardSize-2: 0">
+        <span class="placeHolder">{{placeHolder}}</span>
+    </div>
+</div>

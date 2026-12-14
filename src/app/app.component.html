@@ -1,0 +1,35 @@
+<html>
+<div class="gameBoard">
+  <div class="flexRow guessRow">
+    <app-cards-row [cardRow]="gameContext.guessCards" [gameContext]="gameContext" (dragStart)="dragStart($event)"
+      (dragEnd)="dragEnd($event)">
+    </app-cards-row>
+  </div>
+  <app-status-bar class="statusBarRoot" [statusBarData]="gameContext.statusBarData"
+    (switchScreenMode)="toggleScreenMode()" (showHint)="showHint()" (clearGuessRow)="clearGuessRow()"
+    (showCredits)="showCredits()">
+  </app-status-bar>
+  <div class="flexRow">
+    <div>
+      <div *ngFor="let f of [].constructor(gameContext.cardsGrid.numRows); let i = index">
+        <app-cards-row [cardRow]="gameContext.cardsGrid.getCardRow(i)" (dragStart)="dragStart($event)"
+          (dragEnd)="dragEnd($event)" [gameContext]="gameContext" (screenModeChange)="toggleScreenMode()"
+          (switchCards)="switchCards()" (restartGame)="
+          restartGame()" (showHint)="showHint()">
+        </app-cards-row>
+      </div>
+    </div>
+  </div>
+
+  <!-- this is producding many errors on console
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/KJq-QwUjxo4" frameborder="0"
+    allowfullscreen></iframe>
+    -->
+
+
+</div>
+<canvas [ngClass]="{hidden:!gameContext.statusBarData.isWinner}" class="celebration" #celebrationCanvas
+  (click)="finishCelebration()">
+</canvas>
+
+</html>

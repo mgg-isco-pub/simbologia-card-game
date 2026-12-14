@@ -1,0 +1,46 @@
+<div class="flexRow">
+    <h1 mat-dialog-title>Simbología Muysca</h1>
+    <button class="closeButton alignRight"><span class="material-icons" style="color:black"
+            (click)="closeDialog()">close</span></button>
+
+</div>
+<div mat-dialog-content>
+    <table class="creditsTable">
+        <tr>
+            <td>Concepto e ilustración</td>
+            <td>Luz Myriam Gutiérrez Gracia</td>
+        </tr>
+        <tr>
+            <td>Assets</td>
+            <td>Helena Díaz Izquierdo</td>
+        </tr>
+        <tr>
+            <td>Desarrollador</td>
+            <td>Mauricio Gracia Gutiérrez</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>mgg.isco@gmail.com</td>
+        </tr>
+
+    </table>
+    <hr>
+    <div class="flexRow">
+        <div>
+            Cambiar a: <button mat-raised-button class="sb_button" (click)="switchCardMode()">{{cardModeText}}</button>
+        </div>
+        <div class="alignRight">
+            Reiniciar juego <button mat-raised-button class="sb_button" (click)="emitRestartGame()"
+                [disabled]="!data.hasGameStarted"><span class="material-icons">restart_alt</span></button>
+        </div>
+    </div>
+    <div *ngIf="confirmAction">
+        <br>
+        Perderas el progreso del juego, estas de acuerdo ?<br>
+        <br>
+        <div class="flexRow">
+            <button (click)="performAction()" mat-raised-button color="warn">SI</button>
+            <button (click)="hideConfirmation()" mat-raised-button>NO</button>
+        </div>
+    </div>
+</div>

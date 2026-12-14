@@ -1,0 +1,48 @@
+.emptySpace {
+    text-align: center;
+    color: #84634c;
+    border: none;
+    box-shadow: 0 0 1pt 1pt #a99180;
+    border-radius: 14px;
+}
+
+.showingError {
+    background-color: lightcoral;
+}
+
+.showingHint {
+    background-color: #66e380;
+    opacity: 0.6;
+}
+
+.stoppingEffect {
+    background-color: initial;
+    transition: background-color 500ms ease;
+}
+
+.cardSpace {
+    margin: 2px;
+}
+
+.movable {
+    position: absolute;
+}
+
+.selected {
+    background-color: orange;
+}
+
+.effect {
+    position: relative;
+    z-index: 99;
+    border-radius: 14px;
+}
+
+.placeHolder {
+    display: inline-block;
+    width: 95%;
+    color: salmon;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 3px;
+}

@@ -1,0 +1,7 @@
+<div class="cardRow">
+    <div *ngFor="let cs of cardRow.cardSpaces; let i = index">
+        <app-card-space-component [cardSpace]="cs" [placeHolder]="cardRow.getHeader(i)"
+            (dragStarted)="dragStarted($event)" (dragFinished)="dragFinished($event)" [gameContext]="gameContext">
+        </app-card-space-component>
+    </div>
+</div>
